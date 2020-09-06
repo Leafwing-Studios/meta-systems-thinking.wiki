@@ -10,6 +10,7 @@
 8. Integrates smoothly with Rusty traits
 9. Integrates smoothly with ECS architecture
 10. Smooth handling of symmetric elements
+11. Able to alter the rules?
 
 # Important ideas
 1. Stock and flow distinction
@@ -17,3 +18,4 @@
 3. Branch points
 4. Entropy sources
 5. Promoters and suppressors
+6. Memory (see stock)
