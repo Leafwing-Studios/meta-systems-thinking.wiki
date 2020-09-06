@@ -9,6 +9,7 @@
 7. Automatically generate from code?
 8. Integrates smoothly with Rusty traits
 9. Integrates smoothly with ECS architecture
+10. Smooth handling of symmetric elements
 
 # Important ideas
 1. Source / sink / pool
