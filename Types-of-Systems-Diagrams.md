@@ -1,3 +1,5 @@
+[Partial overview](https://www.open.edu/openlearn/science-maths-technology/computing-and-ict/systems-computer/systems-diagramming/content-section-4.3)
+
 # Machinations
 ## References
 [Thesis](https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2012-12.text.pdf)
@@ -9,3 +11,24 @@
 # System Diagram
 ## References
 [Explainer](https://www.mindtools.com/pages/article/newTMC_04.htm)
+
+# Relationship Diagram
+## References
+
+# Relationship Diagram
+## References
+
+# Systems Map
+## References
+
+# Influence Map
+## References
+
+# Causal Loop Diagram
+## References
+
+# Multiple Cause Diagrams
+## References
+
+# Spray Diagrams
+## References
