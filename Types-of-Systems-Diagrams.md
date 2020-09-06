@@ -59,3 +59,7 @@
 # Gene Regulatory Network
 ## References
 [Wiki](https://en.wikipedia.org/wiki/Gene_regulatory_network)
+
+# State Machine Diagram
+## References
+[Wiki](https://en.wikipedia.org/wiki/UML_state_machine)
