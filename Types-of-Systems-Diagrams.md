@@ -37,6 +37,10 @@
 # Sign Graph
 ## References
 
+# Flow diagram
+## References
+[Wiki](https://en.wikipedia.org/wiki/Flow_diagram)
+
 # Flow-block diagrams
 ## References
 
