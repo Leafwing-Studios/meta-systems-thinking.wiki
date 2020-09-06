@@ -11,6 +11,7 @@
 9. Integrates smoothly with ECS architecture
 10. Smooth handling of symmetric elements
 11. Able to alter the rules?
+12. Unambiguous: can implement from the diagrams without argument
 
 # Important ideas
 1. Stock and flow distinction
