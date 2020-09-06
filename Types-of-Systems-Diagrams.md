@@ -41,3 +41,7 @@
 
 # Flow-process diagrams
 ## References
+
+# Causal Diagrams
+## References
+[Defining paper](http://bayes.cs.ucla.edu/R218-B.pdf)
