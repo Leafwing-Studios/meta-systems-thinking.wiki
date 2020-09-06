@@ -35,14 +35,15 @@
 
 # Machinations diagrams
 ## References
-[Thesis](https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2012-12.text.pdf)
-[Site](https://machinations.io/)
+* [Thesis](https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2012-12.text.pdf)
+* [Site](https://machinations.io/)
 
 # Multiple Cause Diagrams
 ## References
 
 # Petri nets
 ## References
+[Wiki](https://en.wikipedia.org/wiki/Petri_net)
 
 # Relationship Diagram
 ## References
