@@ -8,6 +8,7 @@
 # Harel state charts
 ## References
 [Defining paper](http://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf)
+[Slides on the higraph formalism](https://www.cs.mcgill.ca/~hv/classes/MS/lecture.statecharts.pdf)
 
 # System Diagram
 ## References
