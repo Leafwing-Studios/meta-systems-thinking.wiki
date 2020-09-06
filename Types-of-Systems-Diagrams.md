@@ -8,10 +8,6 @@
 # Augmented transition networks
 ## References
 
-# Causal diagrams
-## References
-[Defining paper](http://bayes.cs.ucla.edu/R218-B.pdf)
-
 # Causal loop diagram
 ## References
 
@@ -33,6 +29,10 @@
 ## References
 [Defining paper](http://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf)
 [Slides on the higraph formalism](https://www.cs.mcgill.ca/~hv/classes/MS/lecture.statecharts.pdf)
+
+# Pearl's causal diagrams
+## References
+[Defining paper](http://bayes.cs.ucla.edu/R218-B.pdf)
 
 # Influence map
 ## References
