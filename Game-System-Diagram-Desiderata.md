@@ -7,9 +7,12 @@
 5. Smoothly scales at various levels of details
 6. Able to incorporate various functions
 7. Automatically generate from code?
+8. Integrates smoothly with Rusty traits
+9. Integrates smoothly with ECS architecture
 
 # Important ideas
 1. Source / sink / pool
 2. Delays
 3. Branch points
 4. Entropy sources
+5. Promoters and suppressors
