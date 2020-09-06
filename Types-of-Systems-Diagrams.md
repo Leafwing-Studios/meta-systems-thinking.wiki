@@ -1,19 +1,7 @@
 [Partial overview](https://www.open.edu/openlearn/science-maths-technology/computing-and-ict/systems-computer/systems-diagramming/content-section-4.3)
 [SSADM](https://en.wikipedia.org/wiki/Structured_systems_analysis_and_design_method), the precursor to Documentation-Driven Design.
 
-# Machinations
-## References
-[Thesis](https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2012-12.text.pdf)
-
-# Harel state charts
-## References
-[Defining paper](http://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf)
-[Slides on the higraph formalism](https://www.cs.mcgill.ca/~hv/classes/MS/lecture.statecharts.pdf)
-
-# Relationship Diagram
-## References
-
-# Relationship Diagram
+# Augmented transition networks
 ## References
 
 # Causal diagrams
@@ -37,10 +25,26 @@
 ## References
 [Wiki](https://en.wikipedia.org/wiki/Gene_regulatory_network)
 
+# Harel state charts
+## References
+[Defining paper](http://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf)
+[Slides on the higraph formalism](https://www.cs.mcgill.ca/~hv/classes/MS/lecture.statecharts.pdf)
+
 # Influence map
 ## References
 
+# Machinations diagrams
+## References
+[Thesis](https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2012-12.text.pdf)
+[Site](https://machinations.io/)
+
 # Multiple Cause Diagrams
+## References
+
+# Petri nets
+## References
+
+# Relationship Diagram
 ## References
 
 # Sign Graph
