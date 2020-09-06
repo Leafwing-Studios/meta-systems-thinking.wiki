@@ -1,0 +1,7 @@
+# Machinations
+## References
+[Thesis](https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2012-12.text.pdf)
+
+# State charts
+## References
+[Defining paper](http://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf)
