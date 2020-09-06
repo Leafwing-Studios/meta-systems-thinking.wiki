@@ -7,3 +7,6 @@ Ludemes can no longer be decomposed when they stop being fun as a toy. They exhi
 Ludemes -> Systems -> Games
 
 Ludemes are structural: composed of both the concrete elements of the game, as well as the flows that use them.
+
+# Notes
+* [Ludemes and the linguistic turn](https://dl.acm.org/doi/abs/10.1145/1920778.1920783?download=true) argues that naming is fundamental to knowledge. Ludemes are (verbs / nouns) in this language, giving us the ability to reason about game design. "Ludemes then are not the smallest measurable interactive ‘unit’ in a game, but are instead the smallest loop of engagement in a game that encompasses player choice within a game’s context and its resulting feedback within that context."
