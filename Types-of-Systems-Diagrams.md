@@ -33,7 +33,7 @@
 # Influence map
 ## References
 
-# Machinations diagrams
+# Machinations game economy diagrams
 ## References
 * [Thesis](https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2012-12.text.pdf)
 * [Site](https://machinations.io/)
