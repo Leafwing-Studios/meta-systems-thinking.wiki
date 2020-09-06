@@ -46,3 +46,12 @@
 # Causal Diagrams
 ## References
 [Defining paper](http://bayes.cs.ucla.edu/R218-B.pdf)
+
+# Systems Modelling Language
+## References
+[Wiki](https://en.wikipedia.org/wiki/Systems_Modeling_Language)
+[Detailed reference](https://www.omg.org/spec/SysML/1.6/PDF)
+
+# Gene Regulatory Network
+## References
+[Wiki](https://en.wikipedia.org/wiki/Gene_regulatory_network)
