@@ -12,6 +12,7 @@
 10. Smooth handling of symmetric elements
 11. Able to alter the rules?
 12. Unambiguous: can implement from the diagrams without argument
+13. Design methods should help design games, not just analyze them
 
 # Important ideas
 1. Stock and flow distinction
