@@ -32,3 +32,12 @@
 
 # Spray Diagrams
 ## References
+
+# Sign Graph
+## References
+
+# Flow-block diagrams
+## References
+
+# Flow-process diagrams
+## References
