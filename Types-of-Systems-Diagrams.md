@@ -1,6 +1,10 @@
 [Partial overview](https://www.open.edu/openlearn/science-maths-technology/computing-and-ict/systems-computer/systems-diagramming/content-section-4.3)
 [SSADM](https://en.wikipedia.org/wiki/Structured_systems_analysis_and_design_method), the precursor to Documentation-Driven Design.
 
+# Useful types
+- causal diagrams
+- Machinations diagram, extending stock and flow diagrams and petri nets
+
 # Augmented transition networks
 ## References
 
