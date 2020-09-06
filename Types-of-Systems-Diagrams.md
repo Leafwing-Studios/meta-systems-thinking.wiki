@@ -10,7 +10,7 @@
 
 # System Diagram
 ## References
-[Explainer](https://www.mindtools.com/pages/article/newTMC_04.htm)
+[Explainer](https://www.designorate.com/system-thinking-diagrams/)
 
 # Relationship Diagram
 ## References
