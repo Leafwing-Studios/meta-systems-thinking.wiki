@@ -5,3 +5,7 @@
 # State charts
 ## References
 [Defining paper](http://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf)
+
+# System Diagram
+## References
+[Explainer](https://www.mindtools.com/pages/article/newTMC_04.htm)
