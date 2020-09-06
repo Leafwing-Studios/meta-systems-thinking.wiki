@@ -12,7 +12,7 @@
 10. Smooth handling of symmetric elements
 
 # Important ideas
-1. Source / sink / pool
+1. Stock and flow distinction
 2. Delays
 3. Branch points
 4. Entropy sources
