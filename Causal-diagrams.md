@@ -10,3 +10,4 @@ Causal diagrams are intended to be fast, approximate and descriptive.
 * Causal loop diagrams fail to represent non-monotonic functions elegantly. Which are critical for the creation of sharp bifurcations? Test out some examples
 * Delays are a critical ingredient in determining structural dynamics
 * Super-exponential sensitivity to starting conditions is similarly critical to delays, but not adequately represented? Perhaps this is just the result of undamped feedback loops? Test out some double-pendulums
+* [Useful guidance](http://www.cs.toronto.edu/~sme/SystemsThinking/GuidelinesforDrawingCausalLoopDiagrams.pdf)
