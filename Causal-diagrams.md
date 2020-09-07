@@ -1,6 +1,6 @@
 Causal diagrams are intended to be fast, approximate and descriptive.
 
-* positive and negative paths
+* positive and negative links
 * reinforcing and balancing loops
 * do notation
 
